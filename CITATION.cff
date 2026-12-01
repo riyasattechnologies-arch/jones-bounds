@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Where Do the Jones Polynomial Bounds Break? Testing crosscap and volume bounds on 2,977 prime knots"
+authors:
+  - family-names: Riasat
+    given-names: Sher Baz
+    affiliation: Texas State University
+date-released: 2026-12-01
+license: MIT
+keywords: [knot theory, Jones polynomial, crosscap number, hyperbolic volume, adequate knots]

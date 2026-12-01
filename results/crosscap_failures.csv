@@ -1,0 +1,18 @@
+name,crossing_number,T,C,kl_lower,kl_upper,class,turaev_genus,genus
+8_19,8,0,2,1,1,inadequate non-alternating,1,3
+10_124,10,0,2,1,1,inadequate non-alternating,1,4
+10_132,10,1,3,2,2,inadequate non-alternating,1,2
+11n_38,11,1,3,2,2,inadequate non-alternating,1,2
+11n_139,11,1,3,2,2,inadequate non-alternating,1,1
+12n_148,12,2,4,2,3,inadequate non-alternating,1,3
+12n_153,12,2,4,2,3,inadequate non-alternating,1,4
+12n_243,12,1,3,2,2,inadequate non-alternating,1,4
+12n_366,12,2,4,2,3,inadequate non-alternating,1,3
+12n_402,12,1,3,2,2,inadequate non-alternating,1,3
+12n_403,12,2,4,2,3,inadequate non-alternating,1,3
+12n_502,12,1,3,2,2,inadequate non-alternating,1,4
+12n_553,12,8,3,4,9,inadequate non-alternating,1,2
+12n_574,12,1,3,2,2,inadequate non-alternating,1,5
+12n_640,12,2,4,2,3,inadequate non-alternating,1,4
+12n_642,12,1,4,2,2,inadequate non-alternating,1,2
+12n_850,12,1,3,2,2,inadequate non-alternating,1,4

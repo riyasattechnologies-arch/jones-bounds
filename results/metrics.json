@@ -1,0 +1,65 @@
+{
+  "n_knots": 2977,
+  "n_crosscap_unknown": 573,
+  "crosscap[adequate non-alternating]": {
+    "knots": 63,
+    "bound_holds": 63,
+    "below_lower": 0,
+    "above_upper": 0,
+    "lower_bound_exact": 3
+  },
+  "crosscap[alternating]": {
+    "knots": 1846,
+    "bound_holds": 1846,
+    "below_lower": 0,
+    "above_upper": 0,
+    "lower_bound_exact": 420
+  },
+  "crosscap[inadequate non-alternating]": {
+    "knots": 490,
+    "bound_holds": 473,
+    "below_lower": 1,
+    "above_upper": 16,
+    "lower_bound_exact": 198
+  },
+  "volume[adequate non-alternating]": {
+    "knots": 96,
+    "lower_holds": 96,
+    "upper_holds": 93
+  },
+  "volume[alternating]": {
+    "knots": 1846,
+    "lower_holds": 1846,
+    "upper_holds": 1846
+  },
+  "volume[inadequate non-alternating]": {
+    "knots": 1028,
+    "lower_holds": 819,
+    "upper_holds": 1006
+  },
+  "adequate_unknown_crosscap": 33,
+  "adequate_unknown_narrowed_by_conjecture": 29,
+  "observed_volume_constants": [
+    {
+      "class": "adequate non-alternating",
+      "knots": 96,
+      "max vol/(T-1)": 11.8913,
+      "min vol/(max-1)": 4.5469,
+      "knot achieving min": "12n_888"
+    },
+    {
+      "class": "alternating",
+      "knots": 1846,
+      "max vol/(T-1)": 6.3091,
+      "min vol/(max-1)": 3.7546,
+      "knot achieving min": "9_40"
+    },
+    {
+      "class": "inadequate non-alternating",
+      "knots": 1028,
+      "max vol/(T-1)": 12.7557,
+      "min vol/(max-1)": 2.2472,
+      "knot achieving min": "12n_842"
+    }
+  ]
+}

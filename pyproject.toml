@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jonesbounds"
+version = "1.0.0"
+description = "Testing Jones-polynomial bounds on crosscap number and hyperbolic volume across all prime knots up to 12 crossings"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sher Baz Riasat" }]
+requires-python = ">=3.10"
+dependencies = ["database_knotinfo>=2026.11.2", "numpy>=2.0", "pandas>=2.2", "matplotlib>=3.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jupyter", "nbconvert"]
+
+[tool.setuptools]
+packages = ["jonesbounds"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
